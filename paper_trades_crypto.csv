@@ -45,3 +45,7 @@ timestamp_utc,asset,market_type,side,question,end_utc,market_id,forward_usd,atm_
 2026-12-18 06:33:08,ETH,ABOVE,NO,"Will the price of Ethereum be above $1,400 on December 21?",2026-12-21 17:00,7819095,1428.62,0.5936,0.3734,0.3200,0.0534,2397.02,1.97,OPEN,,,,
 2026-12-18 06:33:08,BTC,ABOVE,NO,"Will the price of Bitcoin be above $44,000 on December 23?",2026-12-23 17:00,7866393,44782.90,0.6693,0.4305,0.3800,0.0505,1768.84,2.04,OPEN,,,,
 2026-12-18 06:33:08,ETH,RANGE,YES,"Will the price of Ethereum be between $1,300 and $1,400 on December 20?",2026-12-20 17:00,7799433,1428.53,0.5889,0.3198,0.2600,0.0598,492.77,2.02,OPEN,,,,
+2026-12-18 13:50:20,BTC,RANGE,YES,"Will the price of Bitcoin be between $42,000 and $44,000 on December 18?",2026-12-18 17:00,7747349,43893.20,0.7781,0.5668,0.5000,0.0668,1816.73,3.34,OPEN,,,,
+2026-12-18 13:50:20,BTC,RANGE,NO,"Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",2026-12-20 17:00,7799392,43893.50,0.6203,0.6854,0.6000,0.0854,2107.05,5.34,OPEN,,,,
+2026-12-18 13:50:20,ETH,ABOVE,NO,"Will the price of Ethereum be above $1,400 on December 23?",2026-12-23 17:00,7866368,1421.31,0.6850,0.4422,0.3900,0.0522,3139.88,2.14,OPEN,,,,
+2026-12-18 13:50:20,ETH,RANGE,YES,"Will the price of Ethereum be between $1,300 and $1,400 on December 21?",2026-12-21 17:00,7819114,1421.21,0.6277,0.3430,0.2900,0.0530,594.64,1.87,OPEN,,,,
