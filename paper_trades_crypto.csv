@@ -52,3 +52,4 @@ timestamp_utc,asset,market_type,side,question,end_utc,market_id,forward_usd,atm_
 2026-12-18 22:46:19,ETH,ABOVE,NO,"Will the price of Ethereum be above $1,500 on December 19?",2026-12-19 17:00,7775466,1524.50,0.6037,0.2827,0.1940,0.0887,1241.72,2.75,OPEN,,,,
 2026-12-18 22:46:19,ETH,RANGE,YES,"Will the price of Ethereum be between $1,400 and $1,500 on December 19?",2026-12-19 17:00,7775525,1524.50,0.6037,0.2817,0.2000,0.0817,469.90,2.55,OPEN,,,,
 2026-12-18 22:46:19,ETH,RANGE,NO,"Will the price of Ethereum be between $1,500 and $1,600 on December 19?",2026-12-19 17:00,7775527,1524.50,0.6037,0.3211,0.2540,0.0671,626.68,2.25,OPEN,,,,
+2026-12-19 06:11:07,ETH,RANGE,YES,"Will the price of Ethereum be between $1,600 and $1,700 on December 19?",2026-12-19 17:00,7775529,1566.19,0.8755,0.2352,0.1840,0.0512,39.01,1.57,OPEN,,,,
