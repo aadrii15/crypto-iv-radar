@@ -1,0 +1,35 @@
+name: Markout Check
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: csv-writer
+  cancel-in-progress: false
+
+jobs:
+  markout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python markout_check.py
+      - name: Commit markout_v2.csv
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f markout_v2.csv ]; then
+            git add markout_v2.csv
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update markout_v2.csv'
+              git pull --rebase
+              git push
+            fi
+          fi

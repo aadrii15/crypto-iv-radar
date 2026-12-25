@@ -7,6 +7,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: csv-writer
+  cancel-in-progress: false
+
 jobs:
   run-crypto-radar:
     runs-on: ubuntu-latest
@@ -16,11 +20,17 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - run: python crypto_iv_v2.py
       - run: python radar_crypto_iv.py
-      - name: Commit crypto paper trades
+      - name: Commit crypto V2 CSVs
         run: |
           git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add paper_trades_crypto.csv
-          git diff --staged --quiet || git commit -m 'Update paper_trades_crypto.csv'
-          git push
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in evaluated_v2.csv trades_v2.csv; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update crypto V2 CSVs'
+            git pull --rebase
+            git push
+          fi
