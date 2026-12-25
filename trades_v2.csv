@@ -1,0 +1,1 @@
+ts_entry,expiry_date_utc,ts_expiry_utc,asset,market_id,token_id,market_type,side,question,k_low,k_high,model_prob,entry_mid,vwap_raw,eff_price,fee_rate,stake_usd,shares,status,outcome,pnl_usd,brier_model,brier_market
