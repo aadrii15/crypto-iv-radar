@@ -1,1 +1,2 @@
 ts_entry,expiry_date_utc,ts_expiry_utc,asset,market_id,token_id,market_type,side,question,k_low,k_high,model_prob,entry_mid,vwap_raw,eff_price,fee_rate,stake_usd,shares,status,outcome,pnl_usd,brier_model,brier_market
+2026-12-27T07:11:15.904677+00:00,2026-12-27,2026-12-27T17:00:00+00:00,BTC,7947578,1215697436848544073186290001379621909271432676010048613696641028415469651457,RANGE,NO,"Will the price of Bitcoin be between $48,000 and $50,000 on December 27?",48000.00,50000.00,0.27943,0.1850,0.1900,0.19154,0.0100,1.09,5.6907,OPEN,,,,
